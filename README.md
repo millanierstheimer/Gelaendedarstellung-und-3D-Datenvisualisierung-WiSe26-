@@ -111,7 +111,7 @@ Im Gegensatz zu einer klassischen Geländedarstellung basieren die Höhen der Pr
 
 Durch die Kombination aus Farb- und Höhenunterschieden lassen sich räumliche Zusammenhänge zwischen dem sozialen Status und der Kinderarmut in den Berliner Kiezen erkennen.
 
-## EP08 – 3D-Visualisierung der Temperatur
+## EP 09 | 3D Visualisierung mehr-dimensionaler Daten
 
 <p align="center">
 <img width="3508" height="2312" alt="Layout_08" src="https://github.com/user-attachments/assets/af8c0d5e-bba6-4a85-9927-e172cc909bfa" />
