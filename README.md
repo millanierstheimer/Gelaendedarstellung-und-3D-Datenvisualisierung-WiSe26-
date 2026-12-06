@@ -119,14 +119,14 @@ Durch die Kombination aus Farb- und Höhenunterschieden lassen sich räumliche Z
 
 ### Umsetzung der Methode
 
-Grundlage ist der **ERA5-Reanalyse-Datensatz** des **Copernicus Climate Change Service (C3S)** (`reanalysis-era5-single-levels`) mit Fokus auf die **Temperatur in 2 m Höhe (`t2m`, in `°C`)** an einem Tag im **November** sowie den 3D- bzw. höhenbezogenen Aufbereitungen (`t2m_voxel_ready.nc`, `t_3d_pressure_voxel_ready_v2.nc` und `t2m_point_cloud.csv`) mit räumlichen Koordinaten und vertikaler Achse.
+Grundlage ist der ERA5-Reanalyse-Datensatz des Copernicus Climate Change Service (C3S) (`reanalysis-era5-single-levels`) mit Fokus auf die Temperatur in 2 m Höhe (`t2m`, in `°C`) an einem Tag im November sowie den 3D- bzw. höhenbezogenen Aufbereitungen (`t2m_voxel_ready.nc`, `t_3d_pressure_voxel_ready_v2.nc` und `t2m_point_cloud.csv`) mit räumlichen Koordinaten und vertikaler Achse.
 
-In einer **3D-Szene** von **ArcGIS Pro** wurden die Daten vor einer dunklen Hintergrundkarte mithilfe verschiedener 3D-Darstellungsformen vergleichend umgesetzt:
+In einer **lokalen 3D-Szene** von **ArcGIS Pro** wurden die Daten vor einer dunklen Hintergrundkarte mithilfe verschiedener 3D-Darstellungsformen vergleichend umgesetzt:
 
 * **3D-Volumenblock (oben links):** Geschlossener 3D-Körper zur kontinuierlichen Darstellung der Temperaturwerte über Fläche und `z`-Achse.
 * **Horizontale Ebenen (oben rechts):** Mehrere horizontale Schnitte bzw. Ebenen, die zur besseren Sichtbarkeit innerer Schichten vertikal auseinandergezogen wurden.
 * **Vertikale Ebenen (unten links):** Profilwände entlang definierter Linien durch das Untersuchungsgebiet, um interne Temperaturverläufe ohne Verdeckung durch äußere Flächen sichtbar zu machen.
-* **3D-Punktwolke / Marker (unten rechts):** Räumliche Darstellung einzelner Mess- bzw. Gitterpunkte mit höhenbezogenen Symbolen.
+* **3D-Punktwolke / Marker (unten rechts):** Räumliche Darstellung einzelner Mess- bzw. Gitterpunkte mit höhenbezogenen Symbolen über der dunklen Basemap.
 
 Durch den Vergleich dieser vier 3D-Visualisierungstechniken lassen sich räumliche Temperaturmuster, vertikale Abstufungen und innere Strukturen der Daten unterschiedlich gut erfassen.
 
